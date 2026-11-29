@@ -36,16 +36,16 @@ export default function Navbar() {
           : "bg-white/0"
       }`}
     >
-      <div className="mx-auto flex h-16 sm:h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
 
         {/* Logo */}
-        <Link href="/" className="flex items-center shrink-0" aria-label="Go to Alvino Technologies home">
+        <Link href="/" className="flex items-center shrink-0" aria-label="Go to Inquib home">
           <Image
-            src="/web.jpeg"
-            alt="Alvino Technologies"
-            width={320}
-            height={107}
-            className={`w-auto object-contain transition-all duration-300 ${solid ? "h-9 sm:h-12" : "h-10 sm:h-14"}`}
+            src="/nav.png"
+            alt="Inquib"
+            width={180}
+            height={60}
+            className={`w-auto object-contain transition-all duration-300 ${solid ? "h-12" : "h-16"}`}
             priority
           />
         </Link>

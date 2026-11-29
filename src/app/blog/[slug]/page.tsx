@@ -12,9 +12,9 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = posts.find(p => p.slug === slug);
-  if (!post) return { title: "Post Not Found — Alvino Technologies" };
+  if (!post) return { title: "Post Not Found — Inquib" };
   return {
-    title: `${post.title} — Alvino Technologies Blog`,
+    title: `${post.title} — Inquib Blog`,
     description: post.excerpt,
   };
 }

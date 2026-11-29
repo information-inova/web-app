@@ -2,8 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Solutions — Alvino Technologies",
-  description: "Discover how Alvino Technologies helps small and medium-sized businesses across different industries improve their digital presence, automate operations, and grow.",
+  title: "Solutions — Inquib",
+  description: "Discover how Inquib helps small and medium-sized businesses across different industries improve their digital presence, automate operations, and grow.",
 };
 
 const solutions = [
@@ -130,7 +130,7 @@ export default function SolutionsPage() {
         </div>
       </section>
 
-      {/* ── Why Alvino Technologies ── */}
+      {/* ── Why Inquib ── */}
       <section className="bg-gray-50 py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-14">

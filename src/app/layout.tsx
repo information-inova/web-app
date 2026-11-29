@@ -5,9 +5,9 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
 export const metadata: Metadata = {
-  title: "Alvino Technologies — Empowering Businesses Through Technology",
+  title: "Inquib — Empowering Businesses Through Technology",
   description:
-    "Alvino Technologies helps small and medium-sized businesses strengthen their digital presence, simplify everyday operations, and grow through practical technology solutions.",
+    "Inquib helps small and medium-sized businesses strengthen their digital presence, simplify everyday operations, and grow through practical technology solutions.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

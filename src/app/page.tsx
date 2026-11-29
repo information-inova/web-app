@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import HeroSlider from "./components/HeroSlider";
 
 /* ─── data ──────────────────────────────────────────────── */
 
@@ -210,58 +211,11 @@ export default function Home() {
           aria-hidden
         />
 
-        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-24 sm:pt-28 pb-12 sm:pb-16 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center w-full">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-28 sm:pt-32 pb-16 sm:pb-20 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center w-full">
 
-          {/* Left copy */}
+          {/* Left copy — sliding hero */}
           <div className="flex flex-col">
-            <span className="inline-flex items-center self-start gap-1.5 rounded-full border border-gray-300 bg-white/80 backdrop-blur-sm px-4 py-1.5 text-[11px] sm:text-xs font-bold text-gray-600 mb-6">
-              Empowering Businesses Through Technology
-            </span>
-
-            <h1 className="text-[2rem] font-extrabold leading-[1.12] text-gray-900 sm:text-5xl lg:text-[3.8rem]">
-              Technology That Helps Your{" "}
-              <span className="bg-gradient-to-r from-blue-700 via-blue-500 to-blue-400 bg-clip-text text-transparent">
-                Business Move Forward.
-              </span>
-            </h1>
-
-            <p className="mt-5 text-base sm:text-lg leading-relaxed text-gray-600">
-              Alvino Technologies helps small and medium-sized businesses strengthen their digital
-              presence, simplify everyday operations, and discover better ways to grow through
-              practical technology solutions.
-            </p>
-            <p className="mt-3 text-sm leading-relaxed text-gray-500">
-              From professional websites to business automation and custom software, we work with
-              you to understand your challenges and build solutions around your needs.
-            </p>
-
-            <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4">
-              <Link
-                href="/contact"
-                className="group inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl w-full sm:w-auto"
-                style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}
-              >
-                Discuss Your Project
-                <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
-              </Link>
-
-              <Link
-                href="/services"
-                className="group inline-flex items-center justify-center gap-2 rounded-full border border-gray-300 px-7 py-3.5 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600 w-full sm:w-auto"
-              >
-                Explore Our Services
-                <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
-              </Link>
-            </div>
-
-            {/* Mobile service pills */}
-            <div className="mt-8 lg:hidden flex flex-wrap gap-2">
-              {["Websites","Web Apps","Mobile","Automation","E-commerce","Consulting"].map(l => (
-                <span key={l} className="inline-flex items-center rounded-full bg-blue-50 px-4 py-1.5 text-xs font-semibold text-blue-600">
-                  {l}
-                </span>
-              ))}
-            </div>
+            <HeroSlider />
           </div>
 
           {/* Right visual */}
@@ -365,7 +319,7 @@ export default function Home() {
       </section>
 
       {/* ══════════════════════════════════════════════════
-          WHAT ALVINO DOES — services
+          WHAT Inquib DOES — services
       ══════════════════════════════════════════════════ */}
       <section className="bg-white py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -491,13 +445,13 @@ export default function Home() {
       </section>
 
       {/* ══════════════════════════════════════════════════
-          WHY CHOOSE ALVINO
+          WHY CHOOSE Inquib
       ══════════════════════════════════════════════════ */}
       <section className="bg-gray-50 py-14 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-12 lg:grid-cols-2 items-center">
           {/* copy */}
           <div>
-            <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Why Alvino Technologies</p>
+            <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-3">Why Inquib</p>
             <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl leading-tight">
               A Business-First Approach{" "}
               <span className="block bg-gradient-to-r from-blue-700 to-blue-500 bg-clip-text text-transparent">
@@ -528,7 +482,7 @@ export default function Home() {
               style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
               <div aria-hidden className="absolute inset-0 opacity-10"
                 style={{ backgroundImage: "radial-gradient(circle at 30% 30%, white 1px, transparent 1px)", backgroundSize: "28px 28px" }} />
-              <Image src="/logo.jpeg" alt="Alvino Technologies" width={200} height={200} className="object-contain relative z-10 w-36 sm:w-48 h-auto" />
+              <Image src="/logo.png" alt="Inquib" width={200} height={200} className="object-contain relative z-10 w-36 sm:w-48 h-auto" />
             </div>
             <div className="absolute -bottom-5 -right-5 h-24 w-24 rounded-2xl opacity-20 hidden sm:block"
               style={{ background: "linear-gradient(135deg,#0099ff,#0044bb)" }} />
